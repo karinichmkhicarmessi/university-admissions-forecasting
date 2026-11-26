@@ -165,69 +165,36 @@ RMSLE = sqrt( (1/n) * Σ [ln(1 + y_pred) - ln(1 + y_true)]² )
 
 ## 7. Визуализация результатов
 
-### 7.1. Динамика количества заявлений
+### 7.1. Прогнозирование количества заявлений
 
-График отображает изменение количества заявлений в течение условных приёмных кампаний.
+График отображает результаты прогнозирования количества заявлений абитуриентов на синтетических данных.
 
-![Динамика количества заявлений](images/applications_timeseries.png)
+![Прогноз количества заявлений](images/forecast_2024.png)
 
 ### 7.2. Сравнение качества моделей
 
-Сравнение прогнозных моделей по метрике RMSLE на синтетических данных.
+Сравнение алгоритмов прогнозирования по метрике RMSLE на синтетических данных.
 
 ![Сравнение моделей](images/model_comparison.png)
 
 Все изображения построены исключительно на искусственных данных.
 
-## 8. Структура проекта
+## 8. Запуск проекта
 
-~~~text
-university-admissions-forecasting/
-│
-├── data/
-│   └── synthetic_applications.csv
-│
-├── notebooks/
-│   └── forecasting_demo.ipynb
-│
-├── src/
-│   ├── generate_synthetic_data.py
-│   └── modeling.py
-│
-├── images/
-│   ├── applications_timeseries.png
-│   └── model_comparison.png
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-~~~
-
-**Основные файлы:**
-
-- `data/` — демонстрационный набор данных.
-- `notebooks/forecasting_demo.ipynb` — анализ данных, обучение и сравнение моделей, прогнозирование и визуализация.
-- `src/generate_synthetic_data.py` — генерация синтетических временных рядов.
-- `src/modeling.py` — формирование признаков, реализация моделей и оценка прогнозов.
-- `images/` — визуализации результатов.
-- `requirements.txt` — список необходимых библиотек.
-
-## 9. Запуск проекта
-
-### 9.1. Клонирование репозитория
+### 8.1. Клонирование репозитория
 
 ~~~bash
 git clone https://github.com/karinichmkhicarmessi/university-admissions-forecasting.git
 cd university-admissions-forecasting
 ~~~
 
-### 9.2. Установка зависимостей
+### 8.2. Установка зависимостей
 
 ~~~bash
 python -m pip install -r requirements.txt
 ~~~
 
-### 9.3. Запуск Jupyter Notebook
+### 8.3. Запуск Jupyter Notebook
 
 ~~~bash
 jupyter notebook notebooks/forecasting_demo.ipynb
@@ -235,7 +202,7 @@ jupyter notebook notebooks/forecasting_demo.ipynb
 
 После открытия ноутбука необходимо последовательно выполнить все ячейки.
 
-## 10. Используемые технологии
+## 9. Используемые технологии
 
 | Категория | Технологии |
 |---|---|
@@ -246,7 +213,7 @@ jupyter notebook notebooks/forecasting_demo.ipynb
 | Визуализация | Matplotlib |
 | Работа с ноутбуками | Jupyter Notebook |
 
-## 11. Итоги
+## 10. Итоги
 
 В проекте рассмотрены различные методы прогнозирования временных рядов: регрессионные модели, методы анализа периодических закономерностей и ансамблевые алгоритмы машинного обучения.
 
